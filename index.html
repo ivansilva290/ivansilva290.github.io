@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Ivan Silva Planejados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    header {
+      position:fixed;
+      width:100%;
+      top:0;
+      background:rgba(0,0,0,0.85);
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:1000;
+    }
+
+    header h1 { font-size:20px; }
+
+    nav a {
+      color:#ccc;
+      margin-left:20px;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    .hero {
+      height:100vh;
+      background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h2 {
+      font-size:42px;
+      max-width:700px;
+      margin-bottom:20px;
+    }
+
+    .hero p {
+      max-width:600px;
+      color:#ddd;
+      margin-bottom:25px;
+    }
+
+    .btn {
+      background:#c59d5f;
+      padding:15px 30px;
+      border-radius:8px;
+      text-decoration:none;
+      color:#fff;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover { transform:scale(1.05); }
+
+    section {
+      padding:80px 20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    h3 {
+      font-size:28px;
+      margin-bottom:20px;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card {
+      background:#1a1a1a;
+      padding:25px;
+      border-radius:12px;
+      border:1px solid #2a2a2a;
+      transition:0.3s;
+    }
+
+    .card:hover { transform:translateY(-5px); }
+
+    .depoimento {
+      background:#1a1a1a;
+      padding:20px;
+      border-left:4px solid #c59d5f;
+      border-radius:8px;
+    }
+
+    .cta {
+      text-align:center;
+      background:#c59d5f;
+      color:#000;
+      border-radius:12px;
+      padding:50px 20px;
+    }
+
+    .cta h3 { color:#000; }
+
+    footer {
+      text-align:center;
+      padding:20px;
+      background:#000;
+      color:#777;
+    }
+
+    .whatsapp-float {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25d366;
+      color:#fff;
+      padding:15px 18px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ivan Silva Planejados</h1>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#prova">Clientes</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Transforme Seu Espaço com Móveis Planejados de Alto Padrão</h2>
+  <p>Projetos exclusivos, acabamento premium e instalação profissional. Seu ambiente com mais valor, beleza e funcionalidade.</p>
+  <a class="btn" href="https://wa.me/+5518997831906">Solicitar Orçamento Agora</a>
+</section>
+
+<section id="servicos">
+  <h3>O que fazemos</h3>
+  <div class="grid">
+    <div class="card">Cozinhas modernas e funcionais</div>
+    <div class="card">Guarda-roupas sob medida</div>
+    <div class="card">Painéis e salas sofisticadas</div>
+    <div class="card">Projetos 100% personalizados</div>
+  </div>
+</section>
+
+<section>
+  <h3>Por que escolher a gente?</h3>
+  <div class="grid">
+    <div class="card">✔ Projeto pensado para seu espaço</div>
+    <div class="card">✔ Materiais de alta qualidade</div>
+    <div class="card">✔ Entrega no prazo</div>
+    <div class="card">✔ Atendimento direto com especialista</div>
+  </div>
+</section>
+
+<section id="prova">
+  <h3>O que nossos clientes dizem</h3>
+  <div class="grid">
+    <div class="depoimento">“Ficou melhor do que eu imaginava, qualidade top!”</div>
+    <div class="depoimento">“Entrega rápida e acabamento impecável.”</div>
+    <div class="depoimento">“Mudou totalmente minha casa.”</div>
+  </div>
+</section>
+
+<section class="cta" id="contato">
+  <h3>Pronto para transformar seu ambiente?</h3>
+  <p>Clique abaixo e fale direto comigo no WhatsApp</p>
+  <a class="btn" href="https://wa.me/+5518997831906">Falar no WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Ivan Silva Planejados</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/+5518997831906">WhatsApp</a>
+
+</body>
+</html>
